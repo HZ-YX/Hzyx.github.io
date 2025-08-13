@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>杭州启航云栖科技</title>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>杭州启航云栖科技 - 使命召唤手游社区</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#7B61FF',
+                        accent: '#FF5E5E',
+                        dark: '#0F172A',
+                        darker: '#0A0F1C',
+                        light: '#F8FAFC'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif']
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate'
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        },
+                        glow: {
+                            '0%': { boxShadow: '0 0 5px rgba(22, 93, 255, 0.5)' },
+                            '100%': { boxShadow: '0 0 20px rgba(22, 93, 255, 0.8)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 0 10px rgba(22, 93, 255, 0.5);
+            }
+            .bg-gradient-tech {
+                background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            }
+            .glass-effect {
+                backdrop-filter: blur(10px);
+                background-color: rgba(15, 23, 42, 0.7);
+            }
+            .border-glow {
+                box-shadow: 0 0 15px rgba(22, 93, 255, 0.5);
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-dark text-light overflow-x-hidden">
+    <!-- 背景装饰 -->
+    <div class="fixed inset-0 -z-10 overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_30%_20%,rgba(22,93,255,0.15)_0%,transparent_40%),radial-gradient(circle_at_70%_60%,rgba(123,97,255,0.15)_0%,transparent_40%)]"></div>
+        <div class="absolute top-20 left-10 w-64 h-64 rounded-full bg-primary/10 blur-3xl animate-pulse-slow"></div>
+        <div class="absolute bottom-20 right-10 w-80 h-80 rounded-full bg-secondary/10 blur-3xl animate-pulse-slow" style="animation-delay: 1s;"></div>
+    </div>
+
+    <!-- 导航栏 -->
+    <header class="glass-effect sticky top-0 z-50 border-b border-primary/20">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                    <i class="fa fa-rocket text-white text-xl"></i>
+                </div>
+                <h1 class="text-xl md:text-2xl font-display font-bold text-white">
+                    启航云栖科技
+                </h1>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-white/80 hover:text-primary transition-colors duration-300">首页</a>
+                <a href="#communities" class="text-white/80 hover:text-primary transition-colors duration-300">社区</a>
+                <a href="#about" class="text-white/80 hover:text-primary transition-colors duration-300">关于我们</a>
+            </nav>
+            <button class="md:hidden text-white text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="min-h-[80vh] flex items-center relative overflow-hidden">
+        <div class="container mx-auto px-4 py-20 md:py-32 relative z-10">
+            <div class="max-w-3xl">
+                <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-display font-bold leading-tight mb-6">
+                    <span class="text-white">杭州启航云栖科技</span>
+                    <span class="block text-primary text-shadow">使命召唤手游社区</span>
+                </h1>
+                <p class="text-[clamp(1rem,2vw,1.25rem)] text-white/70 mb-10 max-w-2xl">
+                    打造专业的使命召唤手游玩家交流平台，连接全球COD手游爱好者，分享游戏技巧与最新资讯。
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#communities" class="px-8 py-3 bg-primary hover:bg-primary/90 text-white font-medium rounded-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/20">
+                        加入社区
+                    </a>
+                    <a href="#about" class="px-8 py-3 bg-transparent border border-primary/50 hover:border-primary text-white font-medium rounded-lg transition-all duration-300 transform hover:-translate-y-1">
+                        了解更多
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hidden lg:block absolute right-0 bottom-0 w-1/2 h-full">
+            <div class="absolute right-10 bottom-10 w-96 h-96 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-full blur-3xl"></div>
+            <img src="https://picsum.photos/id/160/800/800" alt="使命召唤手游游戏画面" class="w-full h-full object-cover opacity-40 mix-blend-overlay">
+        </div>
+    </section>
+
+    <!-- 社区区域 -->
+    <section id="communities" class="py-20 relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-display font-bold mb-4">使命召唤手游社区</h2>
+                <p class="text-white/60 max-w-2xl mx-auto">加入我们的QQ群和频道，与 thousands 名玩家一起交流游戏心得、组队开黑、分享最新资讯</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- QQ群1 -->
+                <div class="bg-gradient-tech rounded-xl p-6 border border-primary/20 hover:border-primary/50 transition-all duration-300 transform hover:-translate-y-2 hover:border-glow group">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mr-4 group-hover:bg-primary/30 transition-colors">
+                            <i class="fa fa-users text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">使命召唤手游交流群</h3>
+                    </div>
+                    <p class="text-white/60 mb-6">一群活跃的使命召唤手游玩家，分享游戏技巧和最新资讯</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <i class="fa fa-qq text-primary mr-2"></i>
+                            <span class="font-mono">160740830</span>
+                        </div>
+                        <button class="copy-btn px-4 py-2 bg-primary/20 hover:bg-primary/30 rounded-lg transition-colors" data-clipboard-text="160740830">
+                            <i class="fa fa-copy mr-1"></i> 复制
+                        </button>
+                    </div>
+                </div>
+
+                <!-- QQ群2 -->
+                <div class="bg-gradient-tech rounded-xl p-6 border border-primary/20 hover:border-primary/50 transition-all duration-300 transform hover:-translate-y-2 hover:border-glow group">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mr-4 group-hover:bg-primary/30 transition-colors">
+                            <i class="fa fa-users text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">使命召唤手游交流群2</h3>
+                    </div>
+                    <p class="text-white/60 mb-6">二群为补充群，同样活跃，欢迎新老玩家加入交流</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <i class="fa fa-qq text-primary mr-2"></i>
+                            <span class="font-mono">925824502</span>
+                        </div>
+                        <button class="copy-btn px-4 py-2 bg-primary/20 hover:bg-primary/30 rounded-lg transition-colors" data-clipboard-text="925824502">
+                            <i class="fa fa-copy mr-1"></i> 复制
+                        </button>
+                    </div>
+                </div>
+
+                <!-- QQ群3 -->
+                <div class="bg-gradient-tech rounded-xl p-6 border border-primary/20 hover:border-primary/50 transition-all duration-300 transform hover:-translate-y-2 hover:border-glow group">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mr-4 group-hover:bg-primary/30 transition-colors">
+                            <i class="fa fa-users text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">使命召唤手游交流群3</h3>
+                    </div>
+                    <p class="text-white/60 mb-6">三群专注于游戏攻略分享和进阶技巧讨论</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <i class="fa fa-qq text-primary mr-2"></i>
+                            <span class="font-mono">757955373</span>
+                        </div>
+                        <button class="copy-btn px-4 py-2 bg-primary/20 hover:bg-primary/30 rounded-lg transition-colors" data-clipboard-text="757955373">
+                            <i class="fa fa-copy mr-1"></i> 复制
+                        </button>
+                    </div>
+                </div>
+
+                <!-- QQ频道 -->
+                <div class="md:col-span-2 lg:col-span-3 bg-gradient-tech rounded-xl p-8 border border-secondary/30 hover:border-secondary/60 transition-all duration-300 transform hover:-translate-y-2 hover:border-glow group">
+                    <div class="flex flex-col md:flex-row md:items-center gap-6">
+                        <div class="w-16 h-16 rounded-lg bg-secondary/20 flex items-center justify-center mr-4 group-hover:bg-secondary/30 transition-colors">
+                            <i class="fa fa-sitemap text-secondary text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-2">使命召唤手游 QQ频道</h3>
+                            <p class="text-white/60 mb-6 max-w-3xl">我们的官方QQ频道，包含多个细分讨论区，有专门的管理员维护秩序，提供最新游戏资讯和活动信息</p>
+                            <div class="flex flex-wrap gap-4">
+                                <a href="https://pd.qq.com/s/3sw3lwqk9" target="_blank" class="px-6 py-3 bg-secondary hover:bg-secondary/90 text-white font-medium rounded-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg hover:shadow-secondary/20 flex items-center">
+                                    <i class="fa fa-link mr-2"></i> 访问频道
+                                </a>
+                                <button class="copy-btn px-6 py-3 bg-transparent border border-secondary/50 hover:border-secondary text-white font-medium rounded-lg transition-all duration-300 flex items-center" data-clipboard-text="https://pd.qq.com/s/3sw3lwqk9">
+                                    <i class="fa fa-copy mr-2"></i> 复制链接
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 功能特点 -->
+    <section class="py-20 bg-darker relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-display font-bold mb-4">加入我们的优势</h2>
+                <p class="text-white/60 max-w-2xl mx-auto">为什么选择加入启航云栖科技的使命召唤手游社区</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-dark/50 rounded-xl p-6 border border-primary/10 hover:border-primary/30 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                        <i class="fa fa-comments text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">活跃社区</h3>
+                    <p class="text-white/60">数千名活跃玩家，24小时不间断交流，随时找到队友</p>
+                </div>
+
+                <div class="bg-dark/50 rounded-xl p-6 border border-primary/10 hover:border-primary/30 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                        <i class="fa fa-trophy text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">赛事活动</h3>
+                    <p class="text-white/60">定期举办社区内赛，有机会获得丰厚奖励和官方关注</p>
+                </div>
+
+                <div class="bg-dark/50 rounded-xl p-6 border border-primary/10 hover:border-primary/30 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                        <i class="fa fa-lightbulb-o text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">攻略技巧</h3>
+                    <p class="text-white/60">专业玩家分享独家攻略，助你快速提升游戏水平</p>
+                </div>
+
+                <div class="bg-dark/50 rounded-xl p-6 border border-primary/10 hover:border-primary/30 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                        <i class="fa fa-newspaper-o text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">最新资讯</h3>
+                    <p class="text-white/60">第一时间获取游戏更新、活动预告等官方资讯</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-20 relative">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-display font-bold mb-6">关于杭州启航云栖科技</h2>
+                    <p class="text-white/70 mb-4">杭州启航云栖科技公司专注于游戏社区运营与游戏文化推广，致力于为广大游戏玩家打造高质量的交流平台。</p>
+                    <p class="text-white/70 mb-6">我们的使命召唤手游社区是公司重点运营项目之一，旨在连接全球COD手游爱好者，创造积极健康的游戏交流环境，促进游戏文化的发展。</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#communities" class="px-6 py-3 bg-primary hover:bg-primary/90 text-white font-medium rounded-lg transition-all duration-300">
+                            加入我们
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+                    <div class="absolute -bottom-4 -right-4 w-64 h-64 bg-secondary/10 rounded-full blur-3xl"></div>
+                    <div class="relative bg-gradient-tech rounded-xl p-8 border border-primary/20 border-glow">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center mr-4">
+                                <i class="fa fa-rocket text-white text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold">启航云栖科技</h3>
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-primary mt-1 mr-3"></i>
+                                <span>专注游戏社区运营多年，经验丰富</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-primary mt-1 mr-3"></i>
+                                <span>拥有专业的运营团队，保障社区环境</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-primary mt-1 mr-3"></i>
+                                <span>与多家游戏厂商保持良好合作关系</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-primary mt-1 mr-3"></i>
+                                <span>致力于打造健康、积极的游戏文化</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-darker py-12 border-t border-primary/20">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                            <i class="fa fa-rocket text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-display font-bold text-white">
+                            启航云栖科技
+                        </h3>
+                    </div>
+                    <p class="text-white/60 mb-4">连接游戏玩家，共创游戏文化</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-dark flex items-center justify-center text-white/60 hover:text-primary hover:bg-dark/80 transition-colors">
+                            <i class="fa fa-weibo"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-dark flex items-center justify-center text-white/60 hover:text-primary hover:bg-dark/80 transition-colors">
+                            <i class="fa fa-wechat"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-dark flex items-center justify-center text-white/60 hover:text-primary hover:bg-dark/80 transition-colors">
+                            <i class="fa fa-qq"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">快速链接</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-white/60 hover:text-primary transition-colors">首页</a></li>
+                        <li><a href="#communities" class="text-white/60 hover:text-primary transition-colors">社区</a></li>
+                        <li><a href="#about" class="text-white/60 hover:text-primary transition-colors">关于我们</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">联系我们</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-white/60">
+                            <i class="fa fa-envelope mr-2"></i>
+                            <span>2597816814@qq.com</span>
+                        </li>
+                        <li class="flex items-center text-white/60">
+                            <i class="fa fa-map-marker mr-2"></i>
+                            <span>杭州市西湖区</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 text-center text-white/40 text-sm">
+                <p>© 2025 杭州启航云栖科技有限公司 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 复制成功提示 -->
+    <div id="copyToast" class="fixed bottom-6 right-6 bg-primary text-white px-4 py-2 rounded-lg shadow-lg transform translate-y-20 opacity-0 transition-all duration-300 flex items-center">
+        <i class="fa fa-check mr-2"></i>
+        <span>复制成功!</span>
+    </div>
+
+    <script>
+        // 复制功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const copyButtons = document.querySelectorAll('.copy-btn');
+            const copyToast = document.getElementById('copyToast');
+
+            copyButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const textToCopy = this.getAttribute('data-clipboard-text');
+                    
+                    navigator.clipboard.writeText(textToCopy).then(() => {
+                        // 显示提示
+                        copyToast.classList.remove('translate-y-20', 'opacity-0');
+                        copyToast.classList.add('translate-y-0', 'opacity-100');
+                        
+                        // 3秒后隐藏提示
+                        setTimeout(() => {
+                            copyToast.classList.remove('translate-y-0', 'opacity-100');
+                            copyToast.classList.add('translate-y-20', 'opacity-0');
+                        }, 3000);
+                    });
+                });
+            });
+
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
